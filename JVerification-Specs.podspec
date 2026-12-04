@@ -25,7 +25,7 @@ Pod::Spec.new do |s|
     }
     s.libraries = "sqlite3.0", "c++.1", "z", "resolv"
     # s.source_files = "*.h"
-    s.vendored_frameworks = "EAccountApiSDK.xcframework", "jverification-ios-3.2.1.xcframework", "OAuth.xcframework", "TYRZUISDK.xcframework"
+    s.vendored_frameworks = "EAccountApiSDK.xcframework", "jverification-ios-3.4.7.xcframework", "OAuth.xcframework", "TYRZUISDK.xcframework"
     # s.vendored_libraries = "*.a"
     s.dependency "JCore"
 end
